@@ -1,0 +1,7 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext", // Or "NodeNext" / "Preserve" depending on your runtime
+    "moduleResolution": "bundler" // Use "NodeNext" if running directly in Node.js
+  }
+}
